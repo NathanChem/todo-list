@@ -11,12 +11,12 @@ const DATA = [
   },
   {
     id: "todo-1",
-    name: "Dors",
+    name: "wjet",
     completed: false,
   },
   {
     id: "todo-2",
-    name: "Répète",
+    name: "yes",
     completed: false,
   },
 ];
